@@ -1,0 +1,4 @@
+test,passed
+Wrong encryption key blocked,True
+Ciphertext tampering detected,True
+Invalid token blocked,True

@@ -1,0 +1,5 @@
+method,record_retention_percent,core_utility_percent,overall_utility_percent,monthly_utility_percent
+M0_baseline,100.0,100.0,100.0,100.0
+M1_fixed_token,100.0,100.0,100.0,100.0
+M2_incident_token,100.0,100.0,100.0,100.0
+M3_proposed,100.0,100.0,75.0,100.0

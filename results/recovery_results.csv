@@ -1,0 +1,3 @@
+metric,attempts,successful_recoveries,rate_percent
+Authorized Recovery,48406,48406,100.0
+Unauthorized Recovery,72609,0,0.0

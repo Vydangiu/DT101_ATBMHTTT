@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+private/
+data/
+*.key
+*.pem
+*.enc
+*identity_vault*
+*audit_log*
+*.log
